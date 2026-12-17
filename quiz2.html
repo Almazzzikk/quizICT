@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ICT квиз 2 (вопросы 56–110)</title>
+<style>
+:root{--bg:#f4f1fb;--card:#fff;--tx:#1d1a2b;--mu:#6b6784;--pr:#7c3aed;--ok:#16a34a;--no:#dc2626;--ln:#e2dcf3;
+--c0:#e11d48;--c1:#2563eb;--c2:#d97706;--c3:#059669;--c4:#7c3aed;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16132a;--card:#221e3b;--tx:#f1eefc;--mu:#a49fc2;--pr:#a78bfa;--ln:#352f58;--ok:#4ade80;--no:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16132a;--card:#221e3b;--tx:#f1eefc;--mu:#a49fc2;--pr:#a78bfa;--ln:#352f58;--ok:#4ade80;--no:#f87171;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 "Trebuchet MS","Segoe UI",system-ui,sans-serif;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:2px solid var(--ln);border-radius:18px;padding:20px}
+h1{font-size:1.7rem;margin:0 0 8px;line-height:1.2}
+.mu{color:var(--mu)}
+button{font:inherit;cursor:pointer}
+.big{background:var(--pr);color:#fff;border:0;border-radius:14px;padding:14px 28px;font-weight:700;font-size:1.1rem;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.big:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.sec{background:transparent;color:var(--tx);border:2px solid var(--ln);border-radius:14px;padding:12px 20px;font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;margin-bottom:8px}
+.pill{background:var(--card);border:2px solid var(--ln);border-radius:99px;padding:4px 14px}
+.bar{height:12px;background:var(--ln);border-radius:9px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;width:100%;background:var(--pr);transform-origin:left;transition:background .3s}
+.q{font-size:1.2rem;font-weight:700;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+@media(min-width:620px){.opts{grid-template-columns:1fr 1fr}.opts .o:nth-child(5){grid-column:1/-1}}
+.o{display:flex;gap:10px;align-items:center;text-align:left;color:#fff;border:0;border-radius:14px;padding:14px;font-weight:600;box-shadow:0 4px 0 rgba(0,0,0,.28);min-height:56px;width:100%}
+.o b{flex:none;width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,.25);display:grid;place-items:center}
+.o:disabled{cursor:default}
+.o.dim{opacity:.35}
+.o.right{outline:4px solid var(--ok);outline-offset:2px}
+.o.wrong{outline:4px solid var(--no);outline-offset:2px;opacity:.7}
+.fb{margin-top:14px;padding:12px 14px;border-radius:12px;border:2px solid var(--ln);font-weight:700}
+.fb.ok{border-color:var(--ok);color:var(--ok)}.fb.no{border-color:var(--no);color:var(--no)}
+.fb small{display:block;font-weight:400;color:var(--tx);margin-top:4px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.score{font-size:3rem;font-weight:800;color:var(--pr);line-height:1}
+.mis{border-top:2px solid var(--ln);padding:12px 0}
+.mis p{margin:0 0 4px}.mis .a{color:var(--ok);font-weight:700}.mis .w{color:var(--no)}
+:focus-visible{outline:3px solid var(--pr);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const DATA=[["Which of the following is NOT a function of the operating system?",["Booting","Provides a user interface","Configures hardware devices","Manages memory","Implemantation"],4,"Загрузка компьютера (booting) — функция ОС, а «implementation» — нет."],["What graphic file format allows data compression",["JPEG","TIFF","PDF","BMP","DOC"],0,""],["This term describes the process of automatically installing a device driver when new hardware is plugged into the computer",["Plug and Play","Soft boot","Virtual memory","Driver","Booting"],0,""],["Which graphic file format is ideal for drawings and graphics, as well as supports transparency and animation",["GIF","TIFF","JPEG","BMP","PDF"],0,""],["Which of the following operating system does not implement multitasking?",["MS DOS","Windows NT","Windows 98","Windows XP","Windows 10"],0,""],["This type of program allows communication between a peripheral device, such as a mouse or printer, and the rest of the computer system",["Device driver","Client","Server","Virtual machine","AI"],0,""],["The physical components of a computer system is",["Hardware","Software","Human ware","Firm ware","Driver"],0,""],["Choose DBMS",["MS Access","Photoshop","Power Point","Unix","MS Excel"],0,""],["How many layers of OSI model are classified on the home page for the network protocols?",["7","8","6","5","4"],0,""],["Protocol – a ...",["Rule data network","Organization to provide access","Software for communication via e-mail","The list of available servers","Computer network"],0,""],["What is a computer network?",["2 or more computers connected together to share data","client and server","a group or system of connected things","interacting with others to share information","computer game club with 10 computers"],0,""],["The arrangement connects the network’s devices in a closed loop",["ring","bus","star","WAN","LAN"],0,""],["In what network topology a single channel connects all communications devices",["bus","ring","star","hierarchical","mesh"],0,""],["The arrangement connects all the network’s devices to a central host computer, through which all communications must pass",["star","bus","ring","hierarchical","mesh"],0,""],["How does a Bridge work?",["connects 2 LAN's together","increases the speed in LAN","sends messages to all computers in the network","sends messages to one computer in the network","boosts signal strength"],0,""],["A device which transfers data from network to Internet",["Router","Hub","Bridge","Switch","Modem"],0,""],["A computer connected to a network is known as a what",["Workstation","Cluster","Mainframe","Peer machine","Stand-alone machine"],0,""],["What device connects multiple computers together in a network and allows them to share data",["Hub","Bridge","Router","Work station","Unit"],0,""],["A computer network within a small geographical area such as a home, school and office building",["LAN","WAN","INTERNET","PAN","DAN"],0,""],["A device that would store all your files on a network. It might store all your emails as well",["Server","Desktop Computer","Work station","Router","Computer C Drive"],0,""],["what is network topology ?",["it is the geometric arrangement of devices on the network.","it is the act of assuming the identity of some other computer or program.","it is an example image of a home network","it defines a common set of rules and signals that computers on the network use to communicat","it is a collection of computers, servers, mainframes, network devices, peripherals, or other devices connected to one another to allow the sharing of data"],0,""],["A group of 8 bits taken as a single unit",["Byte","Bit","Word","Bot","Megabyte"],0,""],["_________ proposed binary data processing (1945)",["John von Neumann","Charles Babbage","Gottfried Leibnitz","Blaise Pascal","William Oughtred"],0,""],["2 terabyte is equal",["2048 Gigabyte","1024 Gigabyte","1024 kilobyte","2048 Megabyte","1024 Megabyte"],0,""],["Personal computers use a number of chips mounted on a main circuit board. What is the common name for such boards?",["Motherboard","Daughterboard","Fatherboard","Breadboard","Biggest board"],0,""],["Ethernet uses",["Bus topology","Ring topology","Star topology","Tree topology","Parallel networks"],0,"Классический Ethernet — шина. Современный Ethernet физически строится звездой."],["Covers a geographic area the size of a city or suburb",["Metropolitan Area Network (MAN)","Local Area Network (LAN)","Wide Area Network","WAN","INTERNET"],0,""],["Based on a ring topology; but can use a star topology",["Token Ring","TCP/IP","Ethernet","Inetrface","Inner area"],0,""],["Covers a wide geographical area, such as a state or a country",["Wide Area Network","Metropolitan Area Network","Local Area Network","LAN","MAN"],0,""],["What process prepares the magnetic surface of a disk by creating concentric circles, called tracks, around the disk?",["Formatting","Copying","Sectioning","Tracking","Implementation"],0,""],["RAM is also known as",["Random Access Memory","Read-only memory","Programmable read-only memory","Erasable programmable read-only memory","Temporary memory"],0,""],["A new technology which provides the ability to create an artificial world and have people interact with it is called",["virtual reality","alternative reality","televirtuality","3-D reality","mixed reality"],0,""],["Super computers are primarily useful for",["Mathematical-intensive scientific applications","Input-output intensive processing","Data-retrieval operations","3-D reality","I/O device"],0,""],["Which of the following persons probably has the least amount of technical knowledge?",["User","Computer professional","Programmer","System Analyst","Computer Operator"],0,""],["Which of the following is used for modulation and demodulation?",["modem","gateway","multiplexer","protocols","bug"],0,""],["Conversion of an octal number 123 to binary number is",["1010011","101010","1011011","111100","1000000"],0,""],["The decimal equivalent of the binary number 1011001 is",["89","78","88","57","91"],0,""],["The decimal equivalent of the binary number 100100 is",["36","33","44","63","77"],0,""],["What is the number of bit patterns provided by a 7-bit code?",["128","64","256","512","222"],0,""],["Conversion of an octal number 44 to binary number is",["100100","110110","101101","110011","1000000"],0,""],["Conversion of an octal number 47 to binary number is",["100111","111010","101100","111100","1000000"],0,""],["What is the number of bit patterns provided by an 8-bit code?",["256","128","64","512","222"],0,""],["The decimal equivalent of the binary number 110101 is",["53","42","33","63","72"],0,""],["Conversion of a binary number 1011111011 to hexadecimal number is",["2FB","DB3","1375","1267","BC3"],0,""],["The decimal equivalent of the binary number 101011 is",["43","41","39","44","46"],0,""],["The binary system uses powers of",["2","16","10","8","11"],0,""],["Conversion of an octal number 74 to binary number is",["111100","111110","110100","110010","1000000"],0,""],["Conversion of an octal number 20 to its binary number is",["10000","10111","10001","10110","1000000"],0,""],["Conversion of a binary number 10101110 to octal number is",["256","534","435","652","234"],0,""],["The octal equivalent of the number 10011,1101 is",["23.64","32.54","63.51","23.53","22.22"],0,""],["The binary equivalent of the Octal number 13,54 is",["1011.1011","1001.111","1101.111","1111.1011","AFF1"],0,""],["Conversion of hexadecimal number 1D7F to a decimal number is",["7551","8771","5557","7781","5555"],0,""],["Conversion of a binary number 10110111100 to hexadecimal number is",["5BC","3374","B74","75B","3BB"],0,""],["Conversion of a binary number 11011000 to hexadecimal number is",["D8","87","8C","7A","AC"],0,""],["The Hexadecimal equivalent of the binary number 11110111101 is",["7BD","D7C","77D","78B","CBD"],0,""]];
+const T=20,COL=["--c0","--c1","--c2","--c3","--c4"],L="ABCDE";
+const app=document.getElementById("app");
+let D=DATA,list,i,score,streak,right,miss,left,tm,done;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function mix(){D=DATA.map(d=>{const o=d[1].map((t,k)=>[t,k===d[2]]);for(let a=o.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[o[a],o[b]]=[o[b],o[a]]}const p=o.findIndex(x=>/^all of these$/i.test(x[0]));if(p>=0)o.push(o.splice(p,1)[0]);return[d[0],o.map(x=>x[0]),o.findIndex(x=>x[1]),d[3]]})}
+function start(only){mix();list=only||DATA.map((_,k)=>k);i=0;score=0;streak=0;right=0;miss=[];show()}
+function home(){
+app.innerHTML=`<div class="card"><h1>ICT квиз 2 из 4</h1><p class="mu">Вопросы 56–110 · ${DATA.length} вопросов · ${T} секунд на каждый. Чем быстрее правильный ответ, тем больше баллов, а серия верных ответов даёт бонус.</p><div class="row"><button class="big" id="go">Начать</button><a class="sec" href="index.html" style="text-decoration:none">Все квизы</a></div></div>`;
+document.getElementById("go").onclick=()=>start()}
+function show(){
+clearInterval(tm);done=false;left=T;
+const d=D[list[i]];
+app.innerHTML=`<div class="top"><span class="pill">${i+1} / ${list.length}</span><span class="pill" id="sc">${score} баллов</span><span class="pill" id="tl">${T}</span></div>
+<div class="bar"><i id="br"></i></div>
+<div class="card"><p class="q">${esc(d[0])}</p><div class="opts">${d[1].map((t,k)=>`<button class="o" data-k="${k}" style="background:var(${COL[k]})"><b>${L[k]}</b><span>${esc(t)}</span></button>`).join("")}</div><div id="fb"></div></div>`;
+app.querySelectorAll(".o").forEach(b=>b.onclick=()=>ans(+b.dataset.k));
+const t0=Date.now();
+tm=setInterval(()=>{left=Math.max(0,T-(Date.now()-t0)/1000);
+document.getElementById("tl").textContent=Math.ceil(left);
+document.getElementById("br").style.transform=`scaleX(${left/T})`;
+if(left<=0)ans(-1)},100)}
+function ans(k){
+if(done)return;done=true;clearInterval(tm);
+const idx=list[i],d=D[idx],ok=k===d[2];
+let pts=0;
+if(ok){streak++;pts=600+Math.round(400*left/T)+Math.min(streak-1,5)*50;score+=pts;right++}else{streak=0;miss.push([idx,k])}
+app.querySelectorAll(".o").forEach((b,n)=>{b.disabled=true;
+if(n===d[2])b.classList.add("right");else if(n===k)b.classList.add("wrong");else b.classList.add("dim")});
+document.getElementById("sc").textContent=score+" баллов";
+const last=i===list.length-1;
+document.getElementById("fb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?`Верно! +${pts}`+(streak>1?` · серия ${streak}`:""):(k<0?"Время вышло.":"Неверно.")+` Правильный ответ: ${L[d[2]]}`}${d[3]?`<small>${esc(d[3])}</small>`:""}</div><div class="row"><button class="big" id="nx">${last?"Результат":"Дальше"}</button></div>`;
+const nx=document.getElementById("nx");nx.focus();
+nx.onclick=()=>{if(last)end();else{i++;show()}}}
+function end(){
+const n=list.length,p=Math.round(right/n*100);
+app.innerHTML=`<div class="card"><h1>Готово!</h1><div class="score">${score}</div><p class="mu">баллов</p><p><b>${right}</b> из ${n} верно (${p}%)</p><div class="row"><button class="big" id="again">Пройти заново</button>${miss.length?`<button class="sec" id="rm">Повторить ошибки (${miss.length})</button>`:""}</div></div>
+${miss.length?`<div class="card" style="margin-top:14px"><h1 style="font-size:1.2rem">Разбор ошибок</h1>${miss.map(([x,k])=>{const d=D[x];return `<div class="mis"><p>${esc(d[0])}</p><p class="a">${L[d[2]]}) ${esc(d[1][d[2]])}</p>${k>=0?`<p class="w">Ваш ответ: ${L[k]}) ${esc(d[1][k])}</p>`:`<p class="w">Нет ответа</p>`}</div>`}).join("")}</div>`:""}`;
+document.getElementById("again").onclick=()=>start();
+const r=document.getElementById("rm");if(r)r.onclick=()=>start(miss.map(m=>m[0]))}
+home();
+</script>
+</body>
+</html>
